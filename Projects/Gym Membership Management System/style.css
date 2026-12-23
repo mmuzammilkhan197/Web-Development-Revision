@@ -1,0 +1,184 @@
+
+/* ===== General Styling ===== */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #141414;
+  color: #ffffff;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+
+/* ===== Header ===== */
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px 7%;
+  background: #000000;
+  border-bottom: 1px solid #222222;
+}
+
+
+/* ===== Logo ===== */
+
+.logo {
+  font-size: 26px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.logo span {
+  color: #e50914;
+}
+
+
+/* ===== Navigation ===== */
+
+nav ul {
+  display: flex;
+  gap: 32px;
+  list-style: none;
+}
+
+nav a {
+  color: #cccccc;
+  text-decoration: none;
+  font-size: 15px;
+  padding-bottom: 6px;
+  border-bottom: 2px solid transparent;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #ffffff;
+  border-bottom-color: #e50914;
+}
+
+
+/* ===== Header Buttons ===== */
+
+.header-buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.header-buttons a {
+  padding: 9px 20px;
+  border: 1px solid #555555;
+  border-radius: 20px;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+
+/* ===== Sign Up Button ===== */
+
+.signin-btn:hover {
+  border-color: #ffffff;
+  background: #ffffff;
+  color: #000000;
+}
+
+
+/* ===== Login Button ===== */
+
+.header-buttons .login-btn {
+  background: #e50914;
+  border-color: #e50914;
+}
+
+.header-buttons .login-btn:hover {
+  background: #b2070f;
+}
+
+
+/* ===== Home Section ===== */
+
+#home {
+  flex: 1;
+  min-height: 85vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 50px;
+  padding: 40px 7%;
+  background: linear-gradient(115deg, #000000 45%, #3a0509);
+}
+
+.home-img {
+  align-self: flex-end;
+  width: 45%;
+  height: 72vh;
+  object-fit: contain;
+  object-position: bottom;
+}
+
+.home-content {
+  max-width: 550px;
+}
+.home-content-title2{
+  font-size: clamp(36px, 3vw, 68px);
+  font-style: italic;
+  color: #e50914;
+
+}
+#home h1 {
+  max-width: 700px;
+  font-size: clamp(36px, 6vw, 68px);
+  line-height: 1.1;
+}
+
+#home p {
+  margin: 16px 0 28px;
+  color: #cccccc;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+
+/* ===== Join Button ===== */
+
+.join-btn {
+  display: inline-block;
+  padding: 14px 30px;
+  border-radius: 20px;
+  background: #e50914;
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 700;
+  transition: 0.3s;
+}
+
+.join-btn:hover {
+  background: #b2070f;
+}
+
+
+/* ===== Footer ===== */
+
+footer {
+  padding: 24px;
+  text-align: center;
+  color: #999999;
+  font-size: 14px;
+  background: #000000;
+  border-top: 1px solid #222222;
+}
