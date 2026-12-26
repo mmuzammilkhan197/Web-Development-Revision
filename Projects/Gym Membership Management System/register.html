@@ -3,37 +3,83 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>GYMFIT - Login</title>
+    <title>Login & Register - GYMFIT</title>
+    <link rel="icon" type="image/png" href="images/Favicon-image.png" />
     <link rel="stylesheet" href="register.css" />
   </head>
   <body>
-    <form id="register" action="" method="post">
-      <h1>GYM<span>FIT</span></h1>
-      <p>Start your fitness journey</p>
-      <div class="tabs"><a href="#login">Login</a><b>Register</b></div>
-      <input type="hidden" name="form" value="register" />
-      <input type="text" name="name" placeholder="Full name" required />
-      <input type="email" name="email" placeholder="Email" required />
-      <input
-        type="password"
-        name="password"
-        placeholder="Password"
-        minlength="8"
-        required
-      />
-      <button type="submit">Register</button>
-      <p class="back"><a href="index.html">Back to Home</a></p>
-    </form>
+    <main class="card">
+      <!-- Left side image -->
+      <div class="auth-image">
+        <a href="index.html" class="logo">GYM<span>FIT</span></a>
+        <div>
+          <h2>NO PAIN. NO GAIN.</h2>
+          <p>Build Strength. Shape Your Future.</p>
+        </div>
+      </div>
 
-    <form id="login" action="" method="post">
-      <h1>GYM<span>FIT</span></h1>
-      <p>Welcome back</p>
-      <div class="tabs"><b>Login</b><a href="#register">Register</a></div>
-      <input type="hidden" name="form" value="login" />
-      <input type="email" name="email" placeholder="Email" required />
-      <input type="password" name="password" placeholder="Password" required />
-      <button type="submit">Login</button>
-      <p class="back"><a href="index.html">Back to Home</a></p>
-    </form>
+      <div class="form-area">
+        <form id="register" action="#" method="POST">
+          <h1>Create Account</h1>
+          <p>Start your fitness journey with GYMFIT.</p>
+
+          <input
+            type="text"
+            name="name"
+            placeholder="Full Name"
+            autocomplete="name"
+            required
+          />
+          <input
+            type="email"
+            name="email"
+            placeholder="Email Address"
+            autocomplete="email"
+            required
+          />
+          <input
+            type="password"
+            name="password"
+            placeholder="Create Password"
+            minlength="8"
+            autocomplete="new-password"
+            required
+          />
+          <button type="submit">Create Account</button>
+
+          <p class="switch">
+            Already have an account? <a href="#login">Login Now</a>
+          </p>
+          <a href="index.html" class="back-home">Back to Home</a>
+        </form>
+
+        <!-- Login form -->
+        <form id="login" action="#" method="POST">
+          <h1>Welcome Back!</h1>
+          <p>Login to your GYMFIT account.</p>
+
+          <input
+            type="email"
+            name="email"
+            placeholder="Email Address"
+            autocomplete="email"
+            required
+          />
+          <input
+            type="password"
+            name="password"
+            placeholder="Password"
+            autocomplete="current-password"
+            required
+          />
+          <button type="submit">Login</button>
+
+          <p class="switch">
+            Don't have an account? <a href="#register">Register Now</a>
+          </p>
+          <a href="index.html" class="back-home">Back to Home</a>
+        </form>
+      </div>
+    </main>
   </body>
 </html>
